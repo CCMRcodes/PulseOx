@@ -1,0 +1,154 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA NEWPULSEOX20132017
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote NEWPULSEOX20132017 (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA NEWPULSEOX20132017
+
+
+NOTE: Read 20 rows from NEWPULSEOX20132017.
+NOTE: Wrote NEWPULSEOX20132017 (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=NEWPULSEOX20132017
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 20 rows from NEWPULSEOX20132017.
+NOTE: Wrote NEWPULSEOX20132017 (20 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_vitaltype.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA all_data
+
+
+NOTE: Read 20 rows from NEWPULSEOX20132017.
+NOTE: Wrote all_data (20 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_lpm.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA need_clean dont_clean
+
+NOTE: Multi-output DATA step splits stream into: need_clean dont_clean
+
+NOTE: Read 20 rows from all_data.
+NOTE: Wrote need_clean (20 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dont_clean_cohort
+
+
+NOTE: Read 4 rows from dont_clean.
+NOTE: Wrote dont_clean_cohort (4 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA PulseOx20132017_v1
+
+
+NOTE: Read 16 rows from need_clean.
+NOTE: Wrote PulseOx20132017_v1 (16 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA PulseOx20132017_v2
+
+
+NOTE: Read 16 rows from PulseOx20132017_v1.
+NOTE: Wrote PulseOx20132017_v2 (16 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table pulse_noLmin created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_supplementalo2.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA pulse_noLmin2
+
+
+NOTE: Read 6 rows from pulse_noLmin.
+NOTE: Wrote pulse_noLmin2 (6 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA cohort1_20132017_test
+
+
+NOTE: Read 6 rows from pulse_noLmin2.
+NOTE: Wrote cohort1_20132017_test (6 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA cohort1A_20132017 cohort1B_20132017
+
+NOTE: Multi-output DATA step splits stream into: cohort1A_20132017 cohort1B_20132017
+
+NOTE: Read 6 rows from cohort1_20132017_test.
+NOTE: Wrote cohort1A_20132017 (6 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table pulse_lmin created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_supplementalo2.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA pulse_lmin_only2
+
+
+NOTE: Read 10 rows from pulse_lmin.
+NOTE: Wrote pulse_lmin_only2 (10 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA cohort2_20132017
+
+
+NOTE: Read 10 rows from pulse_lmin_only2.
+NOTE: Wrote cohort2_20132017 (10 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA PulseOx_final
+
+
+NOTE: Read 4 rows from dont_clean_cohort.
+NOTE: Read 10 rows from cohort1A_20132017.
+NOTE: Read 20 rows from cohort2_20132017.
+NOTE: Wrote PulseOx_final (20 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_year.spec.json
+NOTE: PROC FREQ statement used.

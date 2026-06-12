@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_pulseox_logistic",
+  "source_file": "Step3_PulseOx_ANALYSIS_2013_2017.sas",
+  "source_blob_sha": "29883035e9fe411976c5dabaf8b06221d78461db",
+  "source_commit": "3e1613eb70d4fc87ef0293db42aab0e267a8c12d",
+  "tier": "real_data",
+  "notes": "Predictive validity analysis from Step3 - PROC LOGISTIC modeling in-hospital mortality as a function of supplemental oxygen level (O2_LPM) on day 1 of hospitalization. External VAPD + PulseOx libnames replaced with 22-row inline DATA step mock covering 10 hospitalizations across 2013-2017. Also exercises PROC SQL window aggregates (sum by group), PROC SORT nodupkey, PROC FREQ, and PROC MEANS by admityear."
+}

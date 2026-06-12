@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_pulseox_clean",
+  "source_file": "Step2_Clean_PulseOx.sas",
+  "source_blob_sha": "d71881e0fe51983c9b257a511dbf4b464927f893",
+  "source_commit": "3e1613eb70d4fc87ef0293db42aab0e267a8c12d",
+  "tier": "real_data",
+  "notes": "Pulse oximetry string-parsing and cleaning pipeline from Step2. External libname vital.pulseox replaced with 20-row inline DATALINES mock. Exercises PROC SORT nodupkey, PROC MEANS, PROC FREQ, DATA step string ops (upcase/compress), PROC SQL subqueries, and the cohort-splitting logic for L/MIN vs % SupplementalO2 formats."
+}
