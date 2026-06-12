@@ -1,0 +1,103 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA VAPD_20132017_v3c
+
+
+NOTE: Wrote VAPD_20132017_v3c (22 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_pulseox_obs_ind.spec.json
+NOTE: ODS plot written: freq_o2_lpm_obs_ind.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Table VAPD_20132017_v3d created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table VAPD_20132017_v3e created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=VAPD_20132017_v3e
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: 12 duplicate observations were deleted.
+NOTE: Read 22 rows from VAPD_20132017_v3e.
+NOTE: Wrote tab1_hosp (10 rows, 22 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=tab1_hosp
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 10 rows from tab1_hosp.
+NOTE: Wrote tab1_hosp (10 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA tab1_hosp
+
+
+NOTE: Read 10 rows from tab1_hosp.
+NOTE: Wrote tab1_hosp (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA day1_only
+
+
+NOTE: Read 22 rows from VAPD_20132017_v3c.
+NOTE: Wrote day1_only (10 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=day1_only
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 10 rows from day1_only.
+NOTE: Wrote day1_only (10 rows, 18 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=day1_only
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 10 rows from day1_only.
+NOTE: Wrote day1_only_v2 (10 rows, 18 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_o2_lpm.spec.json
+NOTE: ODS plot written: freq_inhosp_mort.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC LOGISTIC data=day1_only_v2
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: ODS plot written: logistic_oddsratio.spec.json
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: DATA hist_oxygen
+
+
+NOTE: Read 22 rows from VAPD_20132017_v3c.
+NOTE: Wrote hist_oxygen (12 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_o2_lpm.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA pulseox_only
+
+
+NOTE: Read 22 rows from VAPD_20132017_v3c.
+NOTE: Wrote pulseox_only (22 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_count.spec.json
+NOTE: PROC FREQ statement used.

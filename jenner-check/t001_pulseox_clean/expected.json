@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-06-12T02:25:00Z",
+  "_captured_run_id": "r_019eb9a1916d71d2af5b8d8306afa4f6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (20 lines)",
+    "NOTE: Wrote NEWPULSEOX20132017 (20 rows, 8 columns)"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-06-12T02:32:00Z",
+  "_captured_run_id": "r_019eb9a44da47a128e971eedf3b1613f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote VAPD_20132017_v3c (22 rows, 18 columns)",
+    "NOTE: PROC LOGISTIC data=day1_only_v2"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

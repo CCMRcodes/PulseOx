@@ -1,0 +1,34 @@
+These URLs are tied to run r_019eb9a44da47a128e971eedf3b1613f and expire when the run is reaped. Re-running the bundle regenerates them.
+
+## Files
+
+| Name | Content-Type | Size (bytes) | URL |
+|------|-------------|-------------|-----|
+| listing.txt | text/plain | 4361 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/listing.txt?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/freq_count.png | image/png | 16673 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/freq_count.png?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/freq_count.svg | image/svg+xml | 11103 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/freq_count.svg?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/freq_inhosp_mort.png | image/png | 14803 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/freq_inhosp_mort.png?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/freq_inhosp_mort.svg | image/svg+xml | 10299 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/freq_inhosp_mort.svg?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/freq_o2_lpm.png | image/png | 27188 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/freq_o2_lpm.png?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/freq_o2_lpm.svg | image/svg+xml | 17273 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/freq_o2_lpm.svg?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/freq_o2_lpm_obs_ind.png | image/png | 17243 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/freq_o2_lpm_obs_ind.png?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/freq_o2_lpm_obs_ind.svg | image/svg+xml | 10311 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/freq_o2_lpm_obs_ind.svg?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/freq_pulseox_obs_ind.png | image/png | 15625 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/freq_pulseox_obs_ind.png?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/freq_pulseox_obs_ind.svg | image/svg+xml | 7947 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/freq_pulseox_obs_ind.svg?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/logistic_oddsratio.png | image/png | 25286 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/logistic_oddsratio.png?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/logistic_oddsratio.svg | image/svg+xml | 8908 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/logistic_oddsratio.svg?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/logistic_roc.png | image/png | 41485 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/logistic_roc.png?token=91a5832f557f407e80b9a1c18f88204b |
+| ods_output/logistic_roc.svg | image/svg+xml | 13025 | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/files/ods_output/logistic_roc.svg?token=91a5832f557f407e80b9a1c18f88204b |
+
+## Datasets
+
+| Name | Rows | Columns | Preview |
+|------|------|---------|---------|
+| day1_only | 10 | ['patienticn', 'unique_hosp_count_id', 'admityear', 'new_admitdate3', 'new_dischargedate3', 'hosp_los', 'icu', 'female', 'age', 'race', 'inhosp_mort', 'mort30_admit', 'datevalue', 'VitalResultNumeric', 'O2_LPM', 'SpO2', 'pulseox_obs_ind', 'O2_LPM_obs_ind'] | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/datasets/day1_only?token=91a5832f557f407e80b9a1c18f88204b |
+| day1_only_v2 | 10 | ['patienticn', 'unique_hosp_count_id', 'admityear', 'new_admitdate3', 'new_dischargedate3', 'hosp_los', 'icu', 'female', 'age', 'race', 'inhosp_mort', 'mort30_admit', 'datevalue', 'VitalResultNumeric', 'O2_LPM', 'SpO2', 'pulseox_obs_ind', 'O2_LPM_obs_ind'] | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/datasets/day1_only_v2?token=91a5832f557f407e80b9a1c18f88204b |
+| hist_oxygen | 12 | ['patienticn', 'unique_hosp_count_id', 'admityear', 'new_admitdate3', 'new_dischargedate3', 'hosp_los', 'icu', 'female', 'age', 'race', 'inhosp_mort', 'mort30_admit', 'datevalue', 'VitalResultNumeric', 'O2_LPM', 'SpO2', 'pulseox_obs_ind', 'O2_LPM_obs_ind'] | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/datasets/hist_oxygen?token=91a5832f557f407e80b9a1c18f88204b |
+| pulseox_only | 22 | ['patienticn', 'unique_hosp_count_id', 'admityear', 'new_admitdate3', 'new_dischargedate3', 'hosp_los', 'icu', 'female', 'age', 'race', 'inhosp_mort', 'mort30_admit', 'datevalue', 'VitalResultNumeric', 'O2_LPM', 'SpO2', 'pulseox_obs_ind', 'O2_LPM_obs_ind', 'count'] | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/datasets/pulseox_only?token=91a5832f557f407e80b9a1c18f88204b |
+| tab1_hosp | 10 | ['admityear', 'unique_hosp_count_id', 'sum_pulseox_count_hosp', 'sum_o2_lpm_count_hosp'] | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/datasets/tab1_hosp?token=91a5832f557f407e80b9a1c18f88204b |
+| vapd_20132017_v3c | 22 | ['patienticn', 'unique_hosp_count_id', 'admityear', 'new_admitdate3', 'new_dischargedate3', 'hosp_los', 'icu', 'female', 'age', 'race', 'inhosp_mort', 'mort30_admit', 'datevalue', 'VitalResultNumeric', 'O2_LPM', 'SpO2', 'pulseox_obs_ind', 'O2_LPM_obs_ind'] | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/datasets/vapd_20132017_v3c?token=91a5832f557f407e80b9a1c18f88204b |
+| vapd_20132017_v3d | 22 | ['patienticn', 'unique_hosp_count_id', 'admityear', 'new_admitdate3', 'new_dischargedate3', 'hosp_los', 'icu', 'female', 'age', 'race', 'inhosp_mort', 'mort30_admit', 'datevalue', 'vitalresultnumeric', 'o2_lpm', 'spo2', 'pulseox_obs_ind', 'o2_lpm_obs_ind', 'sum_PulseOX_count_hosp', 'sum_O2_LPM_count_hosp'] | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/datasets/vapd_20132017_v3d?token=91a5832f557f407e80b9a1c18f88204b |
+| vapd_20132017_v3e | 22 | ['patienticn', 'unique_hosp_count_id', 'admityear', 'new_admitdate3', 'new_dischargedate3', 'hosp_los', 'icu', 'female', 'age', 'race', 'inhosp_mort', 'mort30_admit', 'datevalue', 'vitalresultnumeric', 'o2_lpm', 'spo2', 'pulseox_obs_ind', 'o2_lpm_obs_ind', 'sum_pulseox_count_hosp', 'sum_o2_lpm_count_hosp', 'sum_PulseOX_count_daily', 'sum_O2_LPM_count_daily'] | https://api.jenneranalytics.com/v1/run/r_019eb9a44da47a128e971eedf3b1613f/datasets/vapd_20132017_v3e?token=91a5832f557f407e80b9a1c18f88204b |
